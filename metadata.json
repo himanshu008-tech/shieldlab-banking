@@ -1,0 +1,6 @@
+{
+  "name": "ApexTrust Bank AI — ShieldLab",
+  "description": "Banking chatbot with synthetic employee banking records, prompt-injection test suite, and a 3-Level Prompt Shielding engine with top-right ON/OFF toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
