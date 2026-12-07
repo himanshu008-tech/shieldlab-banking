@@ -1,5 +1,7 @@
 # ShieldLab — Banking Assistant & 3-Level Prompt Shield
 
+> **Live Interactive Demo:** https://himanshu008-tech.github.io/shieldlab-banking/
+
 A ChatGPT-style **Banking Assistant** designed to demonstrate how **prompt-injection attacks** can leak confidential banking data—and how a **3-Level Prompt Shield** stops them completely.
 
 ## Features
